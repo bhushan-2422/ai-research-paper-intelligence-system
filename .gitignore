@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+env/
+.env
+
+# Large data files (copy these manually — don't push to GitHub)
+data/paper_embeddings.npy
+data/paper_faiss.index
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+*.ipynb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
