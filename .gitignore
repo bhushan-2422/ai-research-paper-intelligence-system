@@ -3,8 +3,7 @@ venv/
 env/
 .env
 
-# Large data files (copy these manually — don't push to GitHub)
-data/paper_embeddings.npy
+# Large data files — faiss index is auto-generated, so skip it
 data/paper_faiss.index
 
 # Python cache
